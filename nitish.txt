@@ -1,0 +1,4 @@
+This repo is tracked against a fork in my personal git-account
+- this has been done to initiate the sub-module feature of git - to track the theme related repos independently
+- for more details - check the "config" file to see which repo is it tracked against
+- this is for use as the sub-module feature of git with the outer "config" repository
